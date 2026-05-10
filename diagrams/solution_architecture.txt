@@ -1,0 +1,11 @@
+Customer Data
+      ↓
+Data Preprocessing
+      ↓
+AI Prediction Model
+      ↓
+Churn Prediction
+      ↓
+Customer Retention Actions
+      ↓
+Business Insights Dashboard
